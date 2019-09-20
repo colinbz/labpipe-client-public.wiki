@@ -1,5 +1,3 @@
-1. Home
-
-2. Installation
-
-3. Configuration
+* [Home](Home.md)
+* [Installation](Installation.md)
+* [Configuration](Configuration.md)
